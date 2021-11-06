@@ -1,3 +1,7 @@
 Web Framework: Next.js
 
-CSS Framework: [https://tailwindcss.com/](https://tailwindcss.com/)
+CSS Framework: Burma
+
+React.js
+Contentful
+Vercel
